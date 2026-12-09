@@ -1,0 +1,20 @@
+# PARYWEKSH - Python backend and computer-vision dependencies
+# Install with: python -m pip install -r requirements.txt
+
+Flask
+Flask-Cors
+python-dotenv
+
+# Database connector
+mysql-connector-python
+
+# Computer vision and AI
+ultralytics
+opencv-python
+deep-sort-realtime
+easyocr
+numpy
+Pillow
+
+# PDF report generation
+reportlab
